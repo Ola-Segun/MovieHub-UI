@@ -1,0 +1,52 @@
+@import './base.css';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+.hero-card.p-card{
+    width: 100% !important;
+}
+
+.hero-card.p-card .p-card-body{
+    display: flex !important;
+    flex-direction: row !important;
+}
+
+@media (max-width: 680px){
+    .hero-card.p-card .p-card-body{
+        display: flex !important;
+        flex-direction: column-reverse !important;
+        padding: 0px !important;
+    }
+
+    .hero-card.p-card .p-card-body .p-card-content{
+        width: 100% !important;
+    }
+}
+
+.hero-card.p-card .p-card-body .p-card-title{
+    height: 100%;
+}
+
+.hero-card.p-card .p-card-body .p-card-content{
+    width: 73%;
+}
+
+.p-carousel-item{
+    border: none !important;
+}
+
+.p-carousel-indicator-button{
+  width: 10px !important;
+  height: 10px !important;
+}
+
+/* 
+.hero-card.p-card .p-card-caption{
+    width: 40%;
+} */
+
+/* .p-card .p-card-body .p-card-content{
+    width: -webkit-fill-available !important;
+   } */
